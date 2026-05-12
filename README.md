@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-This project focuses on visualizing and controlling a robotic hand model using URDF in ROS2. The initial plan included using NVIDIA Isaac Sim for reinforcement learning (RL)-based control. However, due to **GPU incompatibility**, Isaac Sim could not be installed or used. As a result, the workflow was adapted to use **ROS2 tools (RViz and Gazebo)** for visualization and control.
+This project focuses on visualizing and controlling a robotic hand model using URDF in ROS2. The initial plan included using NVIDIA Isaac Sim for reinforcement learning (RL)-based control. However, due to **GPU incompatibility**, Isaac Sim could not be installed or used. As a result, the workflow was adapted to use **ROS2 tools (RViz)** for visualization and control.
 
 ---
 
