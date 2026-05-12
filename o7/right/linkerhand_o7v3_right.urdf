@@ -26,7 +26,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/hand_base_link.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/hand_base_link.STL" />
       </geometry>
       <material
         name="">
@@ -41,7 +41,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/hand_base_link.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/hand_base_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -67,7 +67,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/thumb_metacarpals_base1.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/thumb_metacarpals_base1.STL" />
       </geometry>
       <material
         name="">
@@ -81,7 +81,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/thumb_metacarpals_base1.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/thumb_metacarpals_base1.STL" />
       </geometry>
     </collision>
   </link>
@@ -125,7 +125,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/thumb_metacarpals_base2.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/thumb_metacarpals_base2.STL" />
       </geometry>
       <material
         name="">
@@ -139,7 +139,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/thumb_metacarpals_base2.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/thumb_metacarpals_base2.STL" />
       </geometry>
     </collision>
   </link>
@@ -183,7 +183,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/thumb_metacarpals.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/thumb_metacarpals.STL" />
       </geometry>
       <material
         name="">
@@ -197,7 +197,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/thumb_metacarpals.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/thumb_metacarpals.STL" />
       </geometry>
     </collision>
   </link>
@@ -241,7 +241,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/thumb_proximal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/thumb_proximal.STL" />
       </geometry>
       <material
         name="">
@@ -255,7 +255,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/thumb_proximal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/thumb_proximal.STL" />
       </geometry>
     </collision>
   </link>
@@ -303,7 +303,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/thumb_distal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/thumb_distal.STL" />
       </geometry>
       <material
         name="">
@@ -317,7 +317,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/thumb_distal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/thumb_distal.STL" />
       </geometry>
     </collision>
   </link>
@@ -365,7 +365,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/index_proximal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/index_proximal.STL" />
       </geometry>
       <material
         name="">
@@ -379,7 +379,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/index_proximal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/index_proximal.STL" />
       </geometry>
     </collision>
   </link>
@@ -423,7 +423,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/index_middle.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/index_middle.STL" />
       </geometry>
       <material
         name="">
@@ -437,7 +437,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/index_middle.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/index_middle.STL" />
       </geometry>
     </collision>
   </link>
@@ -485,7 +485,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/index_distal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/index_distal.STL" />
       </geometry>
       <material
         name="">
@@ -499,7 +499,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/index_distal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/index_distal.STL" />
       </geometry>
     </collision>
   </link>
@@ -547,7 +547,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/middle_proximal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/middle_proximal.STL" />
       </geometry>
       <material
         name="">
@@ -561,7 +561,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/middle_proximal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/middle_proximal.STL" />
       </geometry>
     </collision>
   </link>
@@ -605,7 +605,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/middle_middle.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/middle_middle.STL" />
       </geometry>
       <material
         name="">
@@ -619,7 +619,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/middle_middle.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/middle_middle.STL" />
       </geometry>
     </collision>
   </link>
@@ -667,7 +667,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/middle_distal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/middle_distal.STL" />
       </geometry>
       <material
         name="">
@@ -681,7 +681,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/middle_distal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/middle_distal.STL" />
       </geometry>
     </collision>
   </link>
@@ -729,7 +729,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/ring_proximal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/ring_proximal.STL" />
       </geometry>
       <material
         name="">
@@ -743,7 +743,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/ring_proximal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/ring_proximal.STL" />
       </geometry>
     </collision>
   </link>
@@ -787,7 +787,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/ring_middle.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/ring_middle.STL" />
       </geometry>
       <material
         name="">
@@ -801,7 +801,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/ring_middle.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/ring_middle.STL" />
       </geometry>
     </collision>
   </link>
@@ -849,7 +849,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/ring_distal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/ring_distal.STL" />
       </geometry>
       <material
         name="">
@@ -863,7 +863,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/ring_distal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/ring_distal.STL" />
       </geometry>
     </collision>
   </link>
@@ -911,7 +911,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/pinky_proximal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/pinky_proximal.STL" />
       </geometry>
       <material
         name="">
@@ -925,7 +925,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/pinky_proximal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/pinky_proximal.STL" />
       </geometry>
     </collision>
   </link>
@@ -969,7 +969,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/pinky_middle.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/pinky_middle.STL" />
       </geometry>
       <material
         name="">
@@ -983,7 +983,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/pinky_middle.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/pinky_middle.STL" />
       </geometry>
     </collision>
   </link>
@@ -1031,7 +1031,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/pinky_distal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/pinky_distal.STL" />
       </geometry>
       <material
         name="">
@@ -1045,7 +1045,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="meshes/pinky_distal.STL" />
+          filename="file:///home/aini/linkerhand-urdf/o7/right/meshes/pinky_distal.STL" />
       </geometry>
     </collision>
   </link>
